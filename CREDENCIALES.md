@@ -3,7 +3,7 @@
 ## Sistema de Gestion y Rendimiento - Homecenter
 
 ### Jefe de Ventas (Administrador)
-- **Email:** jefe@mosquera.com
+- **Email:** jardilar@homecenter.com
 - **Contrasena:** jefe123
 - **Permisos:**
   - Visualizar dashboard completo con metricas y graficas
@@ -13,8 +13,9 @@
   - Ver comparacion de rendimiento vs baseline
 
 ### Asesor de Ventas
-- **Email:** asesor@mosquera.com
+- **Email:** asesor1@homecenter.com
 - **Contrasena:** asesor123
+- **Nota:** Tambien existe asesor2@homecenter.com con la misma contrasena
 - **Permisos:**
   - Crear notas de pedido (NP) con multiples materiales
   - Programar trabajos de corte y enchape
@@ -22,7 +23,7 @@
   - Cerrar notas completadas
 
 ### Cortador 1
-- **Email:** cortador@mosquera.com
+- **Email:** cortador1@homecenter.com
 - **Contrasena:** cortador123
 - **Permisos:**
   - Seleccionar notas de pedido asignadas
@@ -32,14 +33,14 @@
   - Iniciar/finalizar turno de trabajo
 
 ### Cortador 2
-- **Email:** cortador2@mosquera.com
+- **Email:** cortador2@homecenter.com
 - **Contrasena:** cortador123
 - **Permisos:**
   - Mismos permisos que Cortador 1
   - Panel compartido con Cortador 1 (ambos ven las mismas notas)
 
 ### Usuario Baseline (Para establecer metricas de referencia)
-- **Email:** baseline@mosquera.com
+- **Email:** baseline@homecenter.com
 - **Contrasena:** baseline123
 - **Uso especial:**
   - Este usuario se usa para establecer los tiempos de referencia
@@ -51,7 +52,7 @@
 
 ## Como Establecer Metricas de Referencia (Baseline)
 
-1. **Iniciar sesion** con el usuario baseline@mosquera.com
+1. **Iniciar sesion** con el usuario baseline@homecenter.com
 2. **Seleccionar** una nota de pedido
 3. **Ejecutar** el proceso de corte y/o enchape normalmente
 4. **Los tiempos registrados** se guardaran automaticamente como referencia

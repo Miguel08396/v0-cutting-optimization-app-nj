@@ -158,7 +158,7 @@ El sistema baseline permite establecer tiempos de referencia para medir el rendi
 
 ### Como Establecer el Baseline
 
-1. **Inicia sesion** con el usuario especial: baseline@mosquera.com / baseline123
+1. **Inicia sesion** con el usuario especial: baseline@homecenter.com / baseline123
 2. **Selecciona** una nota de pedido normalmente
 3. **Ejecuta** el proceso de corte y/o enchape a tu ritmo optimo
 4. **Los tiempos** se guardan automaticamente como referencia
